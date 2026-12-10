@@ -1,0 +1,51 @@
+
+:root {
+  /* COLORS */
+  --color-bg: #F2F0EB;           /* Blanc cassé */
+  --color-bg-secondary: #000000; /* Noir profond */
+  --color-card: #FFFFFF;         /* Blanc pur */
+
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+
+  --color-text: #1A1A1A;         /* Texte principal */
+  --color-text-light: #707070;   /* Texte secondaire */
+
+  --color-accent: #FFFFFF;       /* Accent blanc */
+  --color-gold: #FFFFFF;         /* Compatibilité ancien code */
+
+  /* FONTS */
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Lato", sans-serif;
+
+  /* LAYOUT */
+  --container-width: 1200px;
+
+  /* ANIMATION */
+  --transition: 0.3s ease;
+}
+
+/* RESET */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+
+  overflow-x: clip;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
